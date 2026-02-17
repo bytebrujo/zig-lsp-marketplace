@@ -1,0 +1,7 @@
+{
+  "name": "zig-lsp",
+  "version": "1.0.0",
+  "description": "Zig language server integration for Claude Code via ZLS",
+  "license": "MIT",
+  "keywords": ["zig", "lsp", "language-server", "zls"]
+}

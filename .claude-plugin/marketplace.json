@@ -1,0 +1,19 @@
+{
+  "name": "zig-tools",
+  "owner": {
+    "name": "Louis"
+  },
+  "metadata": {
+    "description": "Zig language support for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "zig-lsp",
+      "source": "./plugins/zig-lsp",
+      "description": "Zig language server (ZLS) integration providing diagnostics, go-to-definition, and type information",
+      "version": "1.0.0",
+      "keywords": ["zig", "lsp", "language-server", "zls"],
+      "license": "MIT"
+    }
+  ]
+}
