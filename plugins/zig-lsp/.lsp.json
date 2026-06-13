@@ -4,7 +4,7 @@
     "args": [],
     "extensionToLanguage": {
       ".zig": "zig",
-      ".zon": "zon"
+      ".zon": "zig"
     }
   }
 }

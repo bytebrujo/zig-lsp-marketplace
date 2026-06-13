@@ -1,7 +1,10 @@
 {
   "name": "zig-lsp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zig language server integration for Claude Code via ZLS",
+  "author": {
+    "name": "Louis"
+  },
   "license": "MIT",
   "keywords": ["zig", "lsp", "language-server", "zls"]
 }

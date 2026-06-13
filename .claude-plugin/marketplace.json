@@ -11,7 +11,7 @@
       "name": "zig-lsp",
       "source": "./plugins/zig-lsp",
       "description": "Zig language server (ZLS) integration providing diagnostics, go-to-definition, and type information",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "keywords": ["zig", "lsp", "language-server", "zls"],
       "license": "MIT"
     }
